@@ -23,3 +23,18 @@ Data payload to login and/or register as a facebook user:
   facebook_auth_code: 'facebook-oauth-code-goes-here'
 }
 ```
+
+# Users endpoint
+
+## `POST /users`
+
+Creates a new user. Suppored data format at the moment is 
+
+```Javascript
+{
+  email: 'user@mail.com',
+  password: 'somepassword'
+}
+```
+
+The user is rendered back as a response, once successfully created.
