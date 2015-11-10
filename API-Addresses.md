@@ -11,7 +11,7 @@
 {
  latitude: <latitude>,
  longitude: <longitude>,
- radius: <distance from location in meters>
+ radius: <distance_from_location_in_meters>
 }
 ```
 
@@ -27,12 +27,12 @@
     street_1: <street_1>,
     street_2: <street_2>,
     city: <city>,
-    state_code: <state_code, 2 characters>,
+    state_code: <state_code>,
     zip_code: <zip_code>,
-    visited_at: <time and date of the last visit made to this address>,
-    best_canvas_response: <most supportive canvas response value for this address>
+    visited_at: <time_and_date_of_the_last_visit_made_to_this_address>,
+    best_canvas_response: <most_supportive_canvas_response_value_for_this_address>
   }
-}, <repeat for each address>]
+}, /*repeat for each address*/]
 ```
 
 ## Fetching a single address based on search parameters
@@ -71,8 +71,8 @@
     city: <city>,
     state_code: <state_code, 2 characters>,
     zip_code: <zip_code>,
-    visited_at: <time and date of the last visit made to this address>,
-    best_canvas_response: <most supportive canvas response value for this address>
+    visited_at: <time_and_date_of_the_last_visit_made_to_this_address>,
+    best_canvas_response: <most_supportive_canvas_response_value_for_this_address>
   }
 }
 ```
