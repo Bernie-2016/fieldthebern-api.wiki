@@ -29,9 +29,12 @@ Property names are part of the standard format for `password` grant type, which 
 
 ```Javascript
 {
-  facebook_auth_code: 'facebook-oauth-code-goes-here'
+  username: 'facebook',
+  password: <facebook_access_token>
 }
 ```
+
+If the user already exists, then they will simply be logged in. If not, they will be registered and logged in. Facebook account details such as first/last name will be used to fill in the new user details.
 
 Example response: 
 
