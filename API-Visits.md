@@ -13,8 +13,10 @@
     relationships: {
       // only once, and only if the user is visiting a previously known/visited address
       address: { data: { id: <address_id>, type: 'addresses' } }
-      // once for each person that is already matched from the database, but needs to be updated
-      person: { data: { id: <person_id>, type: 'people' } } 
+      people: [
+        // once for each person that is already matched from the database, but needs to be updated
+        { data: { id: <person_id>, type: 'people' } }
+      ]
     }
   },
   included: [
@@ -53,3 +55,57 @@
 ```
 
 * **NOTE**. `best_canvas_response` can be set for address directly only if the user didn't manage to talk to anyone during their visit. It can only be set directly to the values `'Asked to leave'`, `'Not home'` and `'Not yet visited'`. In any other case, the API will set the addresses' `best_canvas_response` to the highest rated canvas response rating of people known to reside at that address.
+
+* It responds with the newly created visit, including a computed score.
+
+```Javascript
+// response format
+{
+  data: {
+    attributes: {
+      duration_sec: <duration_in_seconds>,
+      total_points: <total_points>,
+      created_at: <date_and_time_of_creation>
+    },
+    relationships: {
+      // links the visit to the user who created it
+      user: { data: { id: <user_id>, type: 'users' } }
+      // tracks when and in what way the address was updated by the visit
+      address_update: { data: { id: <address_update_id>, type: 'address_updates' } },
+      // tracks the address that was updated
+      address: { data: { id: <address_id>, type: 'addresses' } }
+      // tracks when, in what way and which people were updated by the visit
+      person_updates: { data: [
+        // once for each updated or created person
+        { id: <person_update_id>, type: 'person_updates' }
+      ]}
+      // tracks people updated by the visit
+      people: { data: [
+       // once for each updated or created person
+       { id: <person_id>, type: 'people' }
+      ],
+      //tracks the associated score
+      score: { data: { id: <score_id>, type: 'scores' } }
+    }
+  },
+  included: [
+    // Data for the associated score object.
+    {
+      id: <score_id>
+      type: 'scores',
+      attributes: {
+        points_for_updates: <points_for_updates>,
+        points_for_knock: <points_for_knock>
+      },
+      relationships: {
+        visit: { data: { id: <visit_id>, type: 'visits' } }
+      }
+    }
+  ]
+}
+```
+
+* If the request fails for some reason, there will be an error response, depending on the reason:
+  * 422 if there are incorrect values for some parameters, ex. `best_canvas_response` was set to an invalid value
+  * 404 if there was an attempt to update a person or an address which does not exist (id was present, but no record with such id and type exists).
+  * 403 if the user is attempting to visit the address too soon after the previous visit by them or another user.
