@@ -1,5 +1,5 @@
 # `GET /addresses`
-
+* Responds with 401 if unauthenticated
 * Behaves in one of two possible ways, depending on the format of the request data
   * It can retrieve a list of addresses within the specified radius of the user.
   * It can retrieve a single address based on search parameters.
