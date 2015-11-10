@@ -4,8 +4,6 @@
 * This endpoint is used to verify if the phone app requires an update or not.
 
 ```
-//Request endpoint
-
 GET /compatibility?version=<app_version>`
 ```
 ```Javascript
