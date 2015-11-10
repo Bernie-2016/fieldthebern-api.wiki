@@ -12,8 +12,8 @@
       first_name: <first_name>,
       last_name: <last_name>,
       state_code: <state_code>,
-      lat: <geographic latitude>,
-      lng: <geographic longitude>
+      lat: <geographic_latitude>,
+      lng: <geographic_longitude>
     } 
   }
 }
@@ -33,15 +33,15 @@
       first_name: <first_name>,
       last_name: <last_name>,
       state_code: <state_code>,
-      lat: <geographic latitude>,
-      lng: <geographic longitude>,
-      photo_thumb_url: <thumbnail photo url>,
-      photo_large_url: <full size photo url>
+      lat: <geographic_latitude>,
+      lng: <geographic_longitude>,
+      photo_thumb_url: <thumbnail_photo_url>,
+      photo_large_url: <full_size_photo_url>
     },
     relationships: {
-      visits: [<array with elements formatted as { data: { id: <visit_id>, type: 'visits' } }>],
-      followers: [<array with elements formatted as { data: { id: <user_id>, type: 'users' } }>],
-      following: [<array with elements formatted as { data: { id: <user_id>, type: 'users' } }>],
+      visits: [/*array with elements formatted as*/ { data: { id: <visit_id>, type: 'visits' } }],
+      followers: [/*array with elements formatted as*/ { data: { id: <user_id>, type: 'users' } }],
+      following: [/*array with elements formatted as*/ { data: { id: <user_id>, type: 'users' } }],
     }
   }
 }
@@ -61,9 +61,9 @@
       first_name: <first_name>,
       last_name: <last_name>,
       state_code: <state_code>,
-      lat: <geographic latitude>,
-      lng: <geographic longitude>,
-      base_64_photo_data: <user photo, base64 encoded>
+      lat: <geographic_latitude>,
+      lng: <geographic_longitude>,
+      base_64_photo_data: <user_photo_base64_encoded>
     } 
   }
 }
