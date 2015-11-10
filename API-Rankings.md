@@ -23,7 +23,7 @@ data: [{
   relationships: {
     user: { data: { id: <user_id>, type: 'users' } }
   }
-}, <once for each ranking>],
+}, /*once for each ranking*/],
 included: [{
   id: <user_id>,
   type: 'users',
@@ -38,5 +38,5 @@ included: [{
     photo_thumb_url: <thumbnail photo url>,
     photo_large_url: <full size photo url>
   }
-}, <once for each user>]
+}, /*once for each user*/]
 ```
