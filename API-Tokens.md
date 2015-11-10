@@ -6,20 +6,20 @@ Used to log in as a regular user, or to both login and register as a Facebook us
 
 ```Javascript
 {
-  grant_type: 'password', // this is fixed
-  username: 'user@mail.com',
-  password: 'somepassword'
+  grant_type: 'password'
+  username: <user_email>,
+  password: <user_password>
 }
 ```
 
 Example response: 
 ```Javascript
 {
-  access_token='331afce6d4d9d71350a2c52d1050a271e9d95346403037bf95ba3ab268b499b7',
-  expires_in=7200,
-  token_type='bearer',
-  user_id='455',
-  created_at=1443510836
+  access_token: <token_string>,
+  expires_in: <time_in_seconds>,
+  token_type: 'bearer',
+  user_id: <user_id>,
+  created_at: <time_of_creation_as_integer>
 }
 ```
 
