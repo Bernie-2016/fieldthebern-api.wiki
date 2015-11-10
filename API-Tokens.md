@@ -2,9 +2,10 @@
 
 Used to log in as a regular user, or to both login and register as a Facebook user.
 
-### Data payload to login as a regular user: 
+## Logging in as regular user 
 
 ```Javascript
+// request format
 {
   grant_type: 'password'
   username: <user_email>,
@@ -12,8 +13,8 @@ Used to log in as a regular user, or to both login and register as a Facebook us
 }
 ```
 
-Example response: 
 ```Javascript
+// response format
 {
   access_token: <token_string>,
   expires_in: <time_in_seconds>,
@@ -22,27 +23,28 @@ Example response:
   created_at: <time_of_creation_as_integer>
 }
 ```
+## Logging in or registering as facebook user
 
-Property names are part of the standard format for `password` grant type, which is why the name of the property is `username` and not `email`.
-
-### Data payload to login and/or register as a facebook user:
+* The request format is the same for both logging in and registering
 
 ```Javascript
+// request format
 {
   username: 'facebook',
   password: <facebook_access_token>
 }
 ```
 
-If the user already exists, then they will simply be logged in. If not, they will be registered and logged in. Facebook account details such as first/last name will be used to fill in the new user details.
-
-Example response: 
+* If the user already exists, then they will simply be logged in. 
+* If not, they will be registered and logged in. 
+* Facebook account details such as first/last name will be used to fill in the new user details.
 
 ```Javascript
+// response format
 {
-  access_token='331afce6d4d9d71350a2c52d1050a271e9d95346403037bf95ba3ab268b499b7',
-  expires_in=7200,
-  token_type='bearer',
-  user_id='455'
+  access_token: <token_string>,
+  expires_in: <time_in_seconds>,
+  token_type: 'bearer',
+  user_id: <user_id>
 }
 ```
