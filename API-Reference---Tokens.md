@@ -1,5 +1,3 @@
-# Tokens endpoint
-
 ## `POST /oauth/tokens`
 
 Used to log in as a regular user, or to both login and register as a Facebook user.
@@ -45,18 +43,3 @@ Example response:
   user_id='455'
 }
 ```
-
-# Users endpoint
-
-## `POST /users`
-
-Creates a new user. Suppored data format at the moment is 
-
-```Javascript
-{
-  email: 'user@mail.com',
-  password: 'somepassword'
-}
-```
-
-The user is rendered back as a response, once successfully created.
