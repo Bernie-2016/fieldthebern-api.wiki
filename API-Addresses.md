@@ -69,7 +69,7 @@
     street_1: <street_1>,
     street_2: <street_2>,
     city: <city>,
-    state_code: <state_code, 2 characters>,
+    state_code: <state_code>,
     zip_code: <zip_code>,
     visited_at: <time_and_date_of_the_last_visit_made_to_this_address>,
     best_canvas_response: <most_supportive_canvas_response_value_for_this_address>
