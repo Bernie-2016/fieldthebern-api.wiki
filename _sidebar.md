@@ -1,3 +1,5 @@
+# API reference
+
 * [Authorization](https://github.com/Bernie-2016/ground-game-api/wiki/API-Authorization)
 * [Users](https://github.com/Bernie-2016/ground-game-api/wiki/API---Users)
 * [Tokens](https://github.com/Bernie-2016/ground-game-api/wiki/API-Tokens)
