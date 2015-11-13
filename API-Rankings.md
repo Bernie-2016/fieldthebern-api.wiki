@@ -1,6 +1,6 @@
 # GET /rankings
 
-* Responds with a 401 if unauthorized
+* Responds with a **401** if unauthorized
 * Responds with a maximum of 11 rankings around the authenticated user, from the requested leaderboard, 5 above, the user themselves and 5 bellow the user.
 * It includes user information with the response.
 
