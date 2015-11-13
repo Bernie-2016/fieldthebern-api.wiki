@@ -1,6 +1,6 @@
 # POST /devices
 
-* Requires authentication, returns 401 if unauthenticated
+* Requires authentication, returns **401** if unauthenticated
 * Used to update or a assign a new device to the current user. Devices are used to send notifications to users.
 
 ```Javascript
@@ -16,7 +16,7 @@ data: {
 }
 ```
 
-* Id should not be present if it's a new device.
+* `Id` should not be present if it's a new device.
 * Returns the created or updated device.
 
 ```Javascript
