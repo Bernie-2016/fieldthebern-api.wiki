@@ -1,6 +1,6 @@
 # `POST /visits`
 
-* Requires authentication, returns 401 if unauthenticated
+* Requires authentication, returns **401** if unauthenticated
 * Registers a new visits to an address with a canvas result for people the user has talked to, etc.
 
 ```Javascript
@@ -106,6 +106,6 @@
 ```
 
 * If the request fails for some reason, there will be an error response, depending on the reason:
-  * 422 if there are incorrect values for some parameters, ex. `best_canvas_response` was set to an invalid value
-  * 404 if there was an attempt to update a person or an address which does not exist (id was present, but no record with such id and type exists).
-  * 403 if the user is attempting to visit the address too soon after the previous visit by them or another user.
+  * **422** if there are incorrect values for some parameters, ex. `best_canvas_response` was set to an invalid value
+  * **404** if there was an attempt to update a person or an address which does not exist (`id` was present, but no record with such `id` and type exists).
+  * **403** if the user is attempting to visit the address too soon after the previous visit by them or another user.
