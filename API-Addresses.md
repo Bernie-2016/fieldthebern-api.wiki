@@ -1,7 +1,7 @@
 # `GET /addresses`
-* Responds with 401 if unauthenticated
+* Responds with **401** if unauthenticated
 * Behaves in one of two possible ways, depending on the format of the request data
-  * It can retrieve a list of addresses within the specified radius of the user.
+  * It can retrieve a list of addresses within the specified `radius` of the user.
   * It can retrieve a single address based on search parameters.
 
 ## Fetching a list of addresses within a radius of a location
@@ -78,5 +78,5 @@
 ```
 
 * Responds with different errors, depending on the issue, if no address is matched by parameters
-  * 404 if address is verified and exists in the real world, but is not present in the database
-  * 400 if address cannot be verified as existing
+  * **404** if address is verified and exists in the real world, but is not present in the database
+  * **400** if address cannot be verified as existing
