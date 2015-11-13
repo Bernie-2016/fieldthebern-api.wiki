@@ -70,11 +70,11 @@
 ```
 
 * Responds in the same format as the `POST /users` endpoint.
-* Responds with a 401 if unauthorized
+* Responds with a **401** if unauthorized
 
 # `GET /users/:id`
 
-* Retrieves a user by id. 
+* Retrieves a user by `id`. 
 * Responds in the same format as the `POST /users` endpoint.
 * It does not require authentication.
 
@@ -82,4 +82,4 @@
 
 * Retrieves the currently logged in user.
 * Responds in the same format as the `POST /users` endpoint. 
-* Responds with a 401 if not authorized.
+* Responds with a **401** if not authorized.
