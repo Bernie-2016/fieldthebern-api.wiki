@@ -1,16 +1,17 @@
-# `POST /oauth/tokens`
+# `POST /oauth/token`
 
 Used to log in as a regular user, or to both login and register as a Facebook user.
 
 ## Logging in as regular user 
 
 ```Javascript
-// request format
-{
-  grant_type: 'password'
-  username: <user_email>,
-  password: <user_password>
-}
+// request format 
+// application/x-www-form-urlencoded; charset=utf-8
+
+grant_type: 'password'
+username: <user_email>,
+password: <user_password>
+
 ```
 
 ```Javascript
