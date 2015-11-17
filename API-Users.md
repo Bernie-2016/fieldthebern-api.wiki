@@ -47,7 +47,7 @@
 }
 ```
 
-# `POST /users/me`
+# `PATCH /users/me`
 
 * Used for updating the currently logged in user. Using this endpoint, the logged in user can update their profile. 
 * Only certain user attributes can be updated, so the request object should look like:
