@@ -47,6 +47,12 @@
 }
 ```
 
+* NOTE: The intended flow in the process of registering a user through their Facebook account is as follows:
+  * Use whichever Facebook SDK or API is available on the client to login to Facebook.
+  * Use Facebook details to fill in the new user details, optionally allow the user to modify that information
+  * Post those details to `POST /users` when the user submits
+  * Use the response data to create a token creation request and post it to `/oauth/tokens` to log in.
+
 # `PATCH /users/me`
 
 * Used for updating the currently logged in user. Using this endpoint, the logged in user can update their profile. 
