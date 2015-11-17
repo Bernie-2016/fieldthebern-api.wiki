@@ -9,14 +9,6 @@
   data: {
     attributes: {
       duration_sec: <duration_in_seconds>,
-    },
-    relationships: {
-      // only once, and only if the user is visiting a previously known/visited address
-      address: { data: { id: <address_id>, type: 'addresses' } }
-      people: [
-        // once for each person that is already matched from the database, but needs to be updated
-        { data: { id: <person_id>, type: 'people' } }
-      ]
     }
   },
   included: [
