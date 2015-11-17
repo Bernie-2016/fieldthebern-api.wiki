@@ -1,4 +1,4 @@
-We authenticate by using the [`POST /oauth/tokens` endpoint](https://github.com/Bernie-2016/ground-game-api/wiki/API-Tokens#post-oauthtokens).
+We authenticate by using the [`POST /oauth/token` endpoint](https://github.com/Bernie-2016/ground-game-api/wiki/API-Tokens#post-oauthtokens).
 
 A successful authentication attempt will return an access token in the reply. 
 
