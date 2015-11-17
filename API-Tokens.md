@@ -4,18 +4,20 @@ Used to log in as a regular or facebook user
 
 ## Logging in as regular user 
 
-```Javascript
-// request format 
-// application/x-www-form-urlencoded; charset=utf-8
-
-grant_type: 'password'
-username: <user_email>,
-password: <user_password>
-
+**Request**
 ```
+// headers
+"Authorization", "Basic " + <Base64 encoding of CLIENT_ID:CLIENT_SECRET>
+"Content-Type", "application/x-www-form-urlencoded; charset=utf-8"
+"Accept", "application/json"
 
+// urlencoded post body
+grant_type=password
+username=<user_email>
+password=<user_password>
+```
+**Response**
 ```Javascript
-// response format
 {
   access_token: <token_string>,
   expires_in: <time_in_seconds>,
