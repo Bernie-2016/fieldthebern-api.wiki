@@ -1,6 +1,6 @@
 # `POST /oauth/token`
 
-Used to log in as a regular user, or to both login and register as a Facebook user.
+Used to log in as a regular or facebook user
 
 ## Logging in as regular user 
 
@@ -24,9 +24,9 @@ password: <user_password>
   created_at: <time_of_creation_as_integer>
 }
 ```
-## Logging in or registering as facebook user
+## Logging in as facebook user
 
-* The request format is the same for both logging in and registering
+* The request format is the same, except the username needs to be set to 'facebook', and the password is actually the Facebook access token retrieved by using whichever Facebook SDK or API the client uses.
 
 ```Javascript
 // request format
@@ -35,10 +35,6 @@ password: <user_password>
   password: <facebook_access_token>
 }
 ```
-
-* If the user already exists, then they will simply be logged in. 
-* If not, they will be registered and logged in. 
-* Facebook account details such as first/last name will be used to fill in the new user details.
 
 ```Javascript
 // response format
