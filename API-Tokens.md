@@ -1,4 +1,4 @@
-# `POST /oauth/token`
+# `POST /oauth/tokens`
 
 Used to log in as a regular or facebook user
 
