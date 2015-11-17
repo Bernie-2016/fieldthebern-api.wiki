@@ -1,7 +1,7 @@
 # `POST /visits`
 
 * Requires authentication, returns **401** if unauthenticated
-* Registers a new visits to an address with a canvas result for people the user has talked to, etc.
+* Registers a new visits to an address with a canvass result for people the user has talked to, etc.
 
 ```Javascript
 // request format
@@ -32,7 +32,7 @@
         city: <city>,
         state_code: <state_code>,
         zip_code: <zip_code>,
-        best_canvas_response: <see_note>
+        best_canvass_response: <see_note>
       }
     },
     // Data for each new or updated person. Id should not be specified if the person is new.
@@ -47,14 +47,14 @@
         preferred_contact_method: <'email'|'phone'>,
         previously_participated_in_caucus_or_primary: <true|false>,
         party_affiliation: <'Unknown'|'Unaffiliated'|'Undeclared'|'Democrat'|'Republican'|'Independent'>,
-        canvas_response: <'Unknown'|'Asked to leave'|'Strongly for'|'Leaning for'|'Undecided'|'Leaning against'|'Strongly against'>
+        canvass_response: <'Unknown'|'Asked to leave'|'Strongly for'|'Leaning for'|'Undecided'|'Leaning against'|'Strongly against'>
       }
     }
   ]
 }
 ```
 
-* **NOTE**. `best_canvas_response` can be set for address directly only if the user didn't manage to talk to anyone during their visit. It can only be set directly to the values `'Asked to leave'`, `'Not home'` and `'Not yet visited'`. In any other case, the API will set the addresses' `best_canvas_response` to the highest rated canvas response rating of people known to reside at that address.
+* **NOTE**. `best_canvass_response` can be set for address directly only if the user didn't manage to talk to anyone during their visit. It can only be set directly to the values `'Asked to leave'`, `'Not home'` and `'Not yet visited'`. In any other case, the API will set the addresses' `best_canvass_response` to the highest rated canvass response rating of people known to reside at that address.
 
 * It responds with the newly created visit, including a computed score.
 
@@ -106,6 +106,6 @@
 ```
 
 * If the request fails for some reason, there will be an error response, depending on the reason:
-  * **422** if there are incorrect values for some parameters, ex. `best_canvas_response` was set to an invalid value
+  * **422** if there are incorrect values for some parameters, ex. `best_canvass_response` was set to an invalid value
   * **404** if there was an attempt to update a person or an address which does not exist (`id` was present, but no record with such `id` and type exists).
   * **403** if the user is attempting to visit the address too soon after the previous visit by them or another user.
