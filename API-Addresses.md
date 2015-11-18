@@ -32,9 +32,12 @@
     visited_at: <time_and_date_of_the_last_visit_made_to_this_address>,
     best_canvass_response: <most_supportive_canvass_response_value_for_this_address>,
     last_canvass_response: <last_canvass_response_value_for_this_address>
+    //see note
   }
 }, /*repeat for each address*/]
 ```
+
+**NOTE:** `best_canvass_response` and `last_canvass_response` respond with "not_yet_visited" and "unknown" respectively when the address hasn't been canvassed previously.
 
 ## Fetching a single address based on search parameters
 
