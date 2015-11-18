@@ -30,7 +30,8 @@
     state_code: <state_code>,
     zip_code: <zip_code>,
     visited_at: <time_and_date_of_the_last_visit_made_to_this_address>,
-    best_canvass_response: <most_supportive_canvass_response_value_for_this_address>
+    best_canvass_response: <most_supportive_canvass_response_value_for_this_address>,
+    last_canvass_response: <last_canvass_response_value_for_this_address>
   }
 }, /*repeat for each address*/]
 ```
@@ -72,7 +73,8 @@
     state_code: <state_code>,
     zip_code: <zip_code>,
     visited_at: <time_and_date_of_the_last_visit_made_to_this_address>,
-    best_canvass_response: <most_supportive_canvass_response_value_for_this_address>
+    best_canvass_response: <most_supportive_canvass_response_value_for_this_address>,
+    last_canvass_response: <last_canvass_response_value_for_this_address>
   }
 }
 ```
