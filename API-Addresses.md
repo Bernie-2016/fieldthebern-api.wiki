@@ -37,7 +37,7 @@
 }, /*repeat for each address*/]
 ```
 
-**NOTE:** `best_canvass_response` and `last_canvass_response` respond with "not_yet_visited" and "unknown" respectively when the address hasn't been canvassed previously.
+**NOTE:** `best_canvass_response` and `last_canvass_response` respond with `not_yet_visited` and `unknown` respectively when the address hasn't been canvassed previously.
 
 ## Fetching a single address based on search parameters
 
