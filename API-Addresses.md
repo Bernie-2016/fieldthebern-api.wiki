@@ -83,3 +83,13 @@ radius=distance_from_location_in_meters
 * Responds with different errors, depending on the issue, if no address is matched by parameters
   * **404** if address is verified and exists in the real world, but is not present in the database
   * **400** if address cannot be verified as existing
+
+404 example response:
+```
+{"errors":[{
+    "id":"ADDRESS_UNMATCHED",
+    "title":"Address unmatched",
+    "detail":"The requested address does not exist in the database.",
+    "status":404}]
+}
+```
