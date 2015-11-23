@@ -6,13 +6,11 @@
 
 ## Fetching a list of addresses within a radius of a location
 
-```Javascript
-// request format
-{
- latitude: <latitude>,
- longitude: <longitude>,
- radius: <distance_from_location_in_meters>
-}
+Request URL params
+```
+latitude=latitude
+longitude=longitude
+radius=distance_from_location_in_meters
 ```
 
 * It responds with a collection of addresses
