@@ -93,3 +93,12 @@ radius=distance_from_location_in_meters
     "status":404}]
 }
 ```
+400 example response:
+```
+{"errors":[{
+    "id":"EASYPOST_ADDRESS_VERIFICATION_ERROR",
+    "title":"Unable to verify address",
+    "detail":"The address you entered was found but more information is needed....",
+    "status":400}]
+}
+```
