@@ -38,18 +38,15 @@ radius=distance_from_location_in_meters
 **NOTE:** `best_canvass_response` and `last_canvass_response` respond with `not_yet_visited` and `unknown` respectively when the address hasn't been canvassed previously.
 
 ## Fetching a single address based on search parameters
-
-```Javascript
-// request format
-{
-  latitude: <latitude>,
-  longitude: <longitude>,
-  street_1: <street_1>,
-  street_2: <street_2>,
-  city: <city>,
-  state_code: <state_code>,
-  zip_code: <zip_code>
-}
+Request URL params
+```
+  latitude
+  longitude
+  street_1
+  street_2
+  city
+  state_code
+  zip_code
 ```
 
 * Not all search parameters are required.
