@@ -46,6 +46,8 @@
   }
 }
 ```
+You need one of `email` or `facebook_access_token` and `facebook_id`
+
 
 * NOTE: The intended flow in the process of registering a user through their Facebook account is as follows:
   * Use whichever Facebook SDK or API is available on the client to login to Facebook.
