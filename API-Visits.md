@@ -39,14 +39,14 @@
         preferred_contact_method: <'email'|'phone'>,
         previously_participated_in_caucus_or_primary: <true|false>,
         party_affiliation: <'unknown_affiliation'|'unaffiliated_affiliation'|'undeclared_affiliation'|'democrat_affiliation'|'republican_affiliation'|'independent_affiliation'>,
-        canvass_response: <'Unknown'|'Asked to leave'|'Strongly for'|'Leaning for'|'Undecided'|'Leaning against'|'Strongly against'>
+        canvass_response: <'unknown'|'asked_to_leave'|'strongly_for'|'leaning_for'|'undecided'|'leaning_against'|'strongly_against'>
       }
     }
   ]
 }
 ```
 
-* **NOTE**. `best_canvass_response` can be set for address directly only if the user didn't manage to talk to anyone during their visit. It can only be set directly to the values `'Asked to leave'`, `'Not home'` and `'Not yet visited'`. In any other case, the API will set the addresses' `best_canvass_response` to the highest rated canvass response rating of people known to reside at that address.
+* **NOTE**. `best_canvass_response` can be set for address directly only if the user didn't manage to talk to anyone during their visit. It can only be set directly to the values `'asked_to_leave'`, `'not_home'` and `'not_yet_visited'`. In any other case, the API will set the addresses' `best_canvass_response` to the highest rated canvass response rating of people known to reside at that address.
 
 * It responds with the newly created visit, including a computed score.
 
