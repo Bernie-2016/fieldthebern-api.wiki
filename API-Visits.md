@@ -38,7 +38,7 @@
         phone: <phone>,
         preferred_contact_method: <'email'|'phone'>,
         previously_participated_in_caucus_or_primary: <true|false>,
-        party_affiliation: <'Unknown'|'Unaffiliated'|'Undeclared'|'Democrat'|'Republican'|'Independent'>,
+        party_affiliation: <'unknown_affiliation'|'unaffiliated_affiliation'|'undeclared_affiliation'|'democrat_affiliation'|'republican_affiliation'|'independent_affiliation'>,
         canvass_response: <'Unknown'|'Asked to leave'|'Strongly for'|'Leaning for'|'Undecided'|'Leaning against'|'Strongly against'>
       }
     }
