@@ -38,7 +38,7 @@
         phone: <phone>,
         preferred_contact_method: <'email'|'phone'>,
         previously_participated_in_caucus_or_primary: <true|false>,
-        party_affiliation: <'unknown_affiliation'|'unaffiliated_affiliation'|'undeclared_affiliation'|'democrat_affiliation'|'republican_affiliation'|'independent_affiliation'>,
+        party_affiliation: <'unknown_affiliation'|'unaffiliated_affiliation'|'undeclared_affiliation'|'democrat_affiliation'|'republican_affiliation'|'independent_affiliation'|'other_affiliation'>,
         canvass_response: <'unknown'|'asked_to_leave'|'strongly_for'|'leaning_for'|'undecided'|'leaning_against'|'strongly_against'>
       }
     }
